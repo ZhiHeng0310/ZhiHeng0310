@@ -8,7 +8,7 @@ I am passionate about Artificial Intelligence, Machine Learning, and Software En
 - Languages: Python, Java, JavaScript, SQL, Flutter
 - AI/ML: Scikit-learn, TensorFlow, PyTorch
 - Backend: Node.js, Express, Spring Boot
-- Tools: Git, GitHub, Firebase, Google Cloud Run
+- Tools: Git, GitHub, Firebase, Google Cloud Run, Supabase
 
 ## 🚀 Featured Projects
 ### 🏥 CareLoop
