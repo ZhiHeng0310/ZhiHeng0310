@@ -12,16 +12,19 @@ I am passionate about Artificial Intelligence, Machine Learning, and Software En
 
 ## 🚀 Featured Projects
 ### 🏥 CareLoop
-AI-powered healthcare platform with Gemini AI integration, Flutter frontend, and Node.js backend.
+AI-powered healthcare platform with Gemini AI integration, Flutter frontend, and Node.js backend built during MyAI
 
 ### 🌱 EcoSnap
-Hackathon sustainability solution with AI-assisted analysis and automation.
+Sustainability solution with AI-assisted analysis and automation built during KitaHack 2026.
 
 ### 📊 Housing Price Prediction
 Machine learning regression models for housing price estimation using Python and Scikit-learn.
 
 ### 🌾 Decision Ledger System
 AI-powered agricultural decision tracking and recommendation system built during UMHackathon 2026.
+
+### ⚠️ Risktify
+Human-AI collaborative, explainable risk assessment platform for loan applications, document intelligence, fraud detection, human review, and audit-ready reporting built during UMDeepTech 2026.
 
 ## 🏆 Achievements
 - AWS Certified AI Practitioner
